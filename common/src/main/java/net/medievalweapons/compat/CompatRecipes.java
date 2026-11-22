@@ -409,30 +409,30 @@ public class CompatRecipes {
                 MedievalMain.identifierOf("pendorite_rapier"), Identifier.parse("minecraft:netherite_upgrade_smithing_template")));
 
         // AdditionalAdditions
-        SMITHING_RECIPES.put("gilded_netherite_small_axe", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_small_axe"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_small_axe"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_long_sword", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_long_sword"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_long_sword"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_dagger", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_dagger"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_dagger"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_big_axe", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_big_axe"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_big_axe"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_lance", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_lance"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_lance"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_healing_staff", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_healing_staff"), Identifier.parse("additionaladditions:gold_ring"), "item",
-                "item", MedievalMain.identifierOf("gilded_netherite_healing_staff"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_mace", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_mace"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_mace"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_francisca", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_francisca"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_francisca"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_javelin", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_javelin"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_javelin"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_ninjato", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_ninjato"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_ninjato"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_sickle", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_sickle"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_sickle"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
-        SMITHING_RECIPES.put("gilded_netherite_rapier", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_rapier"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
-                MedievalMain.identifierOf("gilded_netherite_rapier"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_small_axe", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_small_axe"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_small_axe"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_long_sword", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_long_sword"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_long_sword"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_dagger", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_dagger"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_dagger"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_big_axe", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_big_axe"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_big_axe"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_lance", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_lance"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_lance"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_healing_staff", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_healing_staff"), Identifier.parse("additionaladditions:gold_ring"), "item",
+                "item", MedievalMain.identifierOf("gilded_netherite_aa_healing_staff"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_mace", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_mace"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_mace"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_francisca", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_francisca"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_francisca"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_javelin", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_javelin"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_javelin"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_ninjato", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_ninjato"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_ninjato"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_sickle", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_sickle"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_sickle"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
+        SMITHING_RECIPES.put("gilded_netherite_aa_rapier", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_rapier"), Identifier.parse("additionaladditions:gold_ring"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_aa_rapier"), Identifier.parse("additionaladditions:gilded_netherite_upgrade")));
 
         SMITHING_RECIPES.put("rose_gold_small_axe", new SmithingRecipeMaterial(MedievalMain.identifierOf("iron_small_axe"), Identifier.parse("additionaladditions:rose_gold_alloy"), "item", "item",
                 MedievalMain.identifierOf("rose_gold_small_axe"), Identifier.parse("additionaladditions:rose_gold_upgrade")));

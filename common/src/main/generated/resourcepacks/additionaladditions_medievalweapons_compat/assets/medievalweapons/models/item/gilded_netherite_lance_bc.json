@@ -1,6 +1,0 @@
-{
-  "parent": "medievalweapons:item/lance_bc",
-  "textures": {
-    "layer0": "medievalweapons:item/gilded_netherite_lance"
-  }
-}

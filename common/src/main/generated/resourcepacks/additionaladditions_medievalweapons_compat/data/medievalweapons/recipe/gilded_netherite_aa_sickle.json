@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "additionaladditions:gold_ring",
+  "base": "medievalweapons:netherite_sickle",
+  "result": {
+    "id": "medievalweapons:gilded_netherite_aa_sickle"
+  },
+  "template": "additionaladditions:gilded_netherite_upgrade"
+}

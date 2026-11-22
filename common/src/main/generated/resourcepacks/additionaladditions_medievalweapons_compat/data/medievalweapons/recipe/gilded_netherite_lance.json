@@ -1,9 +1,0 @@
-{
-  "type": "minecraft:smithing_transform",
-  "addition": "additionaladditions:gold_ring",
-  "base": "medievalweapons:netherite_lance",
-  "result": {
-    "id": "medievalweapons:gilded_netherite_lance"
-  },
-  "template": "additionaladditions:gilded_netherite_upgrade"
-}

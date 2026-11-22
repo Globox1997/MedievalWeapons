@@ -1,0 +1,6 @@
+{
+  "parent": "medievalweapons:item/rapier",
+  "textures": {
+    "layer0": "medievalweapons:item/gilded_netherite_aa_rapier"
+  }
+}

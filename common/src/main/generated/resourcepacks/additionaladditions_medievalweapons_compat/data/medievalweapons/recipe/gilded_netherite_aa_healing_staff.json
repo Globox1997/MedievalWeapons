@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "additionaladditions:gold_ring",
+  "base": "medievalweapons:netherite_healing_staff",
+  "result": {
+    "id": "medievalweapons:gilded_netherite_aa_healing_staff"
+  },
+  "template": "additionaladditions:gilded_netherite_upgrade"
+}

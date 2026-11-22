@@ -1,6 +1,0 @@
-{
-  "parent": "medievalweapons:item/long_sword",
-  "textures": {
-    "layer0": "medievalweapons:item/gilded_netherite_long_sword"
-  }
-}

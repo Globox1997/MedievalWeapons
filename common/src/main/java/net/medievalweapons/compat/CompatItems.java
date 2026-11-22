@@ -44,7 +44,7 @@ public class CompatItems {
         MATERIALS_BY_MOD.put("mythicmetals", Set.of("adamantite"));
         MATERIALS_BY_MOD.put("paradise_lost", Set.of("olvite"));
         MATERIALS_BY_MOD.put("byg", Set.of("pendorite"));
-        MATERIALS_BY_MOD.put("additionaladditions", Set.of("gilded_netherite", "rose_gold"));
+        MATERIALS_BY_MOD.put("additionaladditions", Set.of("gilded_netherite_aa", "rose_gold"));
         MATERIALS_BY_MOD.put("mythicupgrades", Set.of("ruby_netherite", "sapphire_netherite"));
         MATERIALS_BY_MOD.put("deeperdarker", Set.of("warden"));
         MATERIALS_BY_MOD.put("earlystage", Set.of("steel", "damascus_steel"));
@@ -66,7 +66,7 @@ public class CompatItems {
             material("adamantite", "mythicmetals", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 1024, 7.0F, 5.0F, 16, "mythicmetals:adamantite_ingot", true, true, 4, 2, 3),
             material("olvite", "paradise_lost", BlockTags.INCORRECT_FOR_IRON_TOOL, 250, 4.5F, 2.0F, 14, "paradise_lost:olvite", true, true, 4, 1, 2),
             material("pendorite", "byg", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2500, 10.0F, 4.0F, 15, "byg:pendorite_ingot", true, true, 4, 2, 2),
-            material("gilded_netherite", "additionaladditions", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2031, 10.0F, 2.0F, 20, "minecraft:netherite_ingot", true, true, 5, 3, 3),
+            material("gilded_netherite_aa", "additionaladditions", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2031, 10.0F, 2.0F, 20, "minecraft:netherite_ingot", true, true, 5, 3, 3),
             material("rose_gold", "additionaladditions", BlockTags.INCORRECT_FOR_IRON_TOOL, 900, 9.0F, 2.0F, 17, "minecraft:copper_ingot", true, true, 3, 1, 1),
             material("ruby_netherite", "mythicupgrades", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2923, 13.0F, 5.0F, 18, "mythicupgrades:ruby", true, true, 5, 3, 3),
             material("sapphire_netherite", "mythicupgrades", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2923, 10.0F, 5.0F, 18, "mythicupgrades:sapphire", true, true, 5, 3, 3),

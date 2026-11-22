@@ -49,51 +49,51 @@
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_small_axe",
+      "id": "medievalweapons:gilded_netherite_aa_small_axe",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_long_sword",
+      "id": "medievalweapons:gilded_netherite_aa_long_sword",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_dagger",
+      "id": "medievalweapons:gilded_netherite_aa_dagger",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_francisca",
+      "id": "medievalweapons:gilded_netherite_aa_francisca",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_big_axe",
+      "id": "medievalweapons:gilded_netherite_aa_big_axe",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_javelin",
+      "id": "medievalweapons:gilded_netherite_aa_javelin",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_lance",
+      "id": "medievalweapons:gilded_netherite_aa_lance",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_healing_staff",
+      "id": "medievalweapons:gilded_netherite_aa_healing_staff",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_mace",
+      "id": "medievalweapons:gilded_netherite_aa_mace",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_ninjato",
+      "id": "medievalweapons:gilded_netherite_aa_ninjato",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_sickle",
+      "id": "medievalweapons:gilded_netherite_aa_sickle",
       "required": false
     },
     {
-      "id": "medievalweapons:gilded_netherite_rapier",
+      "id": "medievalweapons:gilded_netherite_aa_rapier",
       "required": false
     }
   ]

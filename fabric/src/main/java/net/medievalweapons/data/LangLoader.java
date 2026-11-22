@@ -30,7 +30,7 @@ public class LangLoader extends FabricLanguageProvider {
             Map.entry("adamantite", "Adamantite"),
             Map.entry("olvite", "Olvite"),
             Map.entry("pendorite", "Pendorite"),
-            Map.entry("gilded_netherite", "Gilded Netherite"),
+            Map.entry("gilded_netherite_aa", "Gilded Netherite"),
             Map.entry("rose_gold", "Rose Gold"),
             Map.entry("ruby_netherite", "Ruby Netherite"),
             Map.entry("sapphire_netherite", "Sapphire Netherite"),

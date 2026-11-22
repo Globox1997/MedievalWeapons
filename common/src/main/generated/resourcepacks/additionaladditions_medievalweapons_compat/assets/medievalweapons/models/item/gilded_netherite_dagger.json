@@ -1,6 +1,0 @@
-{
-  "parent": "medievalweapons:item/dagger",
-  "textures": {
-    "layer0": "medievalweapons:item/gilded_netherite_dagger"
-  }
-}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "additionaladditions:gold_ring",
+  "base": "medievalweapons:netherite_dagger",
+  "result": {
+    "id": "medievalweapons:gilded_netherite_aa_dagger"
+  },
+  "template": "additionaladditions:gilded_netherite_upgrade"
+}
