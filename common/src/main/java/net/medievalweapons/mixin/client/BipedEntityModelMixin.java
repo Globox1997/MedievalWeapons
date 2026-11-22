@@ -16,6 +16,7 @@ import net.medievalweapons.item.LongSwordItem;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.model.geom.ModelPart;
 import net.minecraft.util.Mth;
+import net.minecraft.client.renderer.entity.state.AvatarRenderState;
 import net.minecraft.client.renderer.entity.state.HumanoidRenderState;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.InteractionHand;
@@ -35,6 +36,18 @@ public abstract class BipedEntityModelMixin {
     @Mutable
     @Final
     public ModelPart head;
+    @Shadow
+    @Mutable
+    @Final
+    public ModelPart body;
+    @Shadow
+    @Mutable
+    @Final
+    public ModelPart rightLeg;
+    @Shadow
+    @Mutable
+    @Final
+    public ModelPart leftLeg;
 
     @Inject(method = "setupAnim(Lnet/minecraft/client/renderer/entity/state/HumanoidRenderState;)V", at = @At(value = "TAIL"))
     private void setAnglesMixin(HumanoidRenderState state, CallbackInfo info) {
@@ -64,16 +77,11 @@ public abstract class BipedEntityModelMixin {
                 }
 
                 if (isBlocking(state, mainHandStack)) {
-                    if (!CompatInit.isBetterCombatLoaded) {
-                        this.rightArm.xRot = -1.25F;
-                        this.leftArm.xRot = -1.17F;
-                        this.rightArm.zRot = 0.7F;
-                    } else {
-                        this.rightArm.xRot = -1.25F;
-                        this.rightArm.yRot = -0.8f;
-                        this.leftArm.xRot = -1.25F;
-                        this.leftArm.yRot = 0.8f;
+                    boolean animated = isAnimated(state);
+                    if (!animated) {
+                        this.setGuardArms(-1.309F, -0.6981F, 0.0F, -1.0647F, 0.6981F, 0.0F);
                     }
+                    this.applyDefenseStance(state, animated);
                 }
             } else if (mainHandStack.is(TagInit.ACROSS_DOUBLE_HANDED_ITEMS) || mainHandStack.getItem() instanceof BigAxeItem) {
                 if (!CompatInit.isBetterCombatLoaded) {
@@ -96,20 +104,45 @@ public abstract class BipedEntityModelMixin {
                     }
                 }
                 if (isBlocking(state, mainHandStack)) {
-                    if (!CompatInit.isBetterCombatLoaded) {
-                        this.rightArm.xRot = -1.0234747F;
-                        this.leftArm.xRot = -1.6393949F;
-                    }else{
-                        this.rightArm.xRot = -1.0234747F;
-                        this.leftArm.xRot = -1.3393949F;
-                        this.rightArm.yRot = -0.6f;
-                        this.leftArm.yRot = 0.15f;
-                        this.rightArm.zRot = 1.0f;
+                    boolean animated = isAnimated(state);
+                    if (!animated) {
+                        this.setGuardArms(-1.0821F, -0.6981F, 0.0F, -0.8029F, 0.8378F, 0.0873F);
                     }
+                    this.applyDefenseStance(state, animated);
                 }
             }
         }
 
+    }
+
+    @Unique
+    private void setGuardArms(float rightX, float rightY, float rightZ, float leftX, float leftY, float leftZ) {
+        this.rightArm.xRot = rightX;
+        this.rightArm.yRot = rightY;
+        this.rightArm.zRot = rightZ;
+        this.leftArm.xRot = leftX;
+        this.leftArm.yRot = leftY;
+        this.leftArm.zRot = leftZ;
+    }
+
+    @Unique
+    private void applyDefenseStance(HumanoidRenderState state, boolean animated) {
+        if (state.isCrouching) {
+            return;
+        }
+        if (!animated) {
+            this.body.xRot += 0.25F;
+            this.rightLeg.z += 3.0F;
+            this.leftLeg.z += 3.0F;
+        }
+        this.rightLeg.zRot += 0.12F;
+        this.leftLeg.zRot -= 0.12F;
+        this.head.xRot += 0.15F;
+    }
+
+    @Unique
+    private static boolean isAnimated(HumanoidRenderState state) {
+        return CompatInit.isPlayerAnimationLibLoaded && state instanceof AvatarRenderState && !state.isCrouching;
     }
 
     @Unique

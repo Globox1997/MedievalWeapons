@@ -1,6 +1,7 @@
 ### Added:
-- Neoforge support
-### Fixed:
 - 
+### Fixed:
+- Longsword better combat animation
+- Dagger better combat animation
 ### Changed:
-- Udpated to 26.3
+- Tweaked blocking animation

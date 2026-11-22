@@ -7,6 +7,8 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.particle.v1.ParticleProviderRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.medievalweapons.MedievalClient;
+import net.medievalweapons.compat.DefenseAnimation;
+import net.medievalweapons.init.CompatInit;
 import net.medievalweapons.init.ModelInit;
 import net.medievalweapons.init.ParticleInit;
 import net.medievalweapons.init.RenderInit;
@@ -22,6 +24,9 @@ public class MedievalWeaponsFabricClient implements ClientModInitializer {
         RenderInit.registerEntityRenderers(EntityRendererRegistry::register);
         ParticleProviderRegistry.getInstance().register(ParticleInit.HEALING_AURA_PARTICLE, ParticleInit.HealingAuraParticle.Factory::new);
         MedievalClientPacket.init();
+        if (CompatInit.isPlayerAnimationLibLoaded) {
+            DefenseAnimation.register();
+        }
         ClientTickEvents.START_CLIENT_TICK.register(MedievalClient::onClientTick);
     }
 

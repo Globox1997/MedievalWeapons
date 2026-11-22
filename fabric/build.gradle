@@ -20,6 +20,9 @@ dependencies {
     compileOnly localRuntime("com.terraformersmc:modmenu:${mod_menu_version}") {
         exclude(group: "net.fabricmc.fabric-api")
     }
+    compileOnly localRuntime("com.zigythebird.playeranim:PlayerAnimationLibFabric:${pal_version}") {
+        exclude(group: "net.fabricmc.fabric-api")
+    }
 }
 
 loom {

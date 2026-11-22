@@ -3,7 +3,9 @@ package net.medievalweapons.neoforge.client;
 import me.shedaniel.autoconfig.AutoConfigClient;
 import net.medievalweapons.MedievalClient;
 import net.medievalweapons.MedievalMain;
+import net.medievalweapons.compat.DefenseAnimation;
 import net.medievalweapons.config.MedievalConfig;
+import net.medievalweapons.init.CompatInit;
 import net.medievalweapons.init.ModelInit;
 import net.medievalweapons.init.ParticleInit;
 import net.medievalweapons.init.RenderInit;
@@ -13,6 +15,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterConditionalItemModelPropertyEvent;
@@ -29,6 +32,11 @@ public class MedievalWeaponsNeoForgeClient {
         modBus.addListener(RegisterParticleProvidersEvent.class,
                 event -> event.registerSpriteSet(ParticleInit.HEALING_AURA_PARTICLE, ParticleInit.HealingAuraParticle.Factory::new));
         MedievalClientPacket.init();
+        modBus.addListener(FMLClientSetupEvent.class, event -> event.enqueueWork(() -> {
+            if (CompatInit.isPlayerAnimationLibLoaded) {
+                DefenseAnimation.register();
+            }
+        }));
         NeoForge.EVENT_BUS.addListener(ClientTickEvent.Pre.class, event -> MedievalClient.onClientTick(Minecraft.getInstance()));
 
         container.registerExtensionPoint(IConfigScreenFactory.class, (modContainer, parent) -> AutoConfigClient.getConfigScreen(MedievalConfig.class, parent).get());

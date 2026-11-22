@@ -23,7 +23,7 @@ public class WeaponAttributesLoader implements DataProvider {
             Map.entry("healing_staff", "bettercombat:wand"),
             Map.entry("javelin", "bettercombat:trident"),
             Map.entry("lance", "bettercombat:spear"),
-            Map.entry("long_sword", "bettercombat:spear"),
+            Map.entry("long_sword", "bettercombat:claymore"),
             Map.entry("mace", "bettercombat:mace"),
             Map.entry("ninjato", "bettercombat:cutlass"),
             Map.entry("rapier", "bettercombat:rapier"),

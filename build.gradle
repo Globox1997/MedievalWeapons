@@ -26,6 +26,18 @@ subprojects {
                 includeGroupAndSubgroups('net.fabricmc')
             }
         }
+        exclusiveContent {
+            forRepository {
+                maven {
+                    name = 'Redlance'
+                    url = uri('https://repo.redlance.org/public')
+                }
+            }
+            filter {
+                includeGroupAndSubgroups('com.zigythebird')
+                includeGroupAndSubgroups('org.redlance')
+            }
+        }
         maven { url = 'https://maven.shedaniel.me/' }
         maven { url = 'https://maven.terraformersmc.com/' }
         maven { url = 'https://api.modrinth.com/maven' }

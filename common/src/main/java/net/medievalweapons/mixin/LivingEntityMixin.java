@@ -33,8 +33,8 @@ public abstract class LivingEntityMixin extends Entity {
     private void getHandSwingDuration(SwingAnimation animation, CallbackInfoReturnable<Integer> info) {
         LivingEntity livingEntity = (LivingEntity) (Object) this;
         ItemStack itemStack = livingEntity.getMainHandItem();
-        if (!CompatInit.isBetterCombatLoaded && itemStack.is(TagInit.ACROSS_DOUBLE_HANDED_ITEMS) || itemStack.is(TagInit.DOUBLE_HANDED_ITEMS) || itemStack.getItem() instanceof LongSwordItem
-                || itemStack.getItem() instanceof BigAxeItem || itemStack.getItem() instanceof LanceItem) {
+        if (!CompatInit.isBetterCombatLoaded && (itemStack.is(TagInit.ACROSS_DOUBLE_HANDED_ITEMS) || itemStack.is(TagInit.DOUBLE_HANDED_ITEMS) || itemStack.getItem() instanceof LongSwordItem
+                || itemStack.getItem() instanceof BigAxeItem || itemStack.getItem() instanceof LanceItem)) {
             info.setReturnValue(10);
         }
     }

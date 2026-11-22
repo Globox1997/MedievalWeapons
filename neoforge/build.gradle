@@ -26,8 +26,18 @@ neoForge {
     }
 }
 
+configurations {
+    localRuntime
+    runtimeClasspath.extendsFrom localRuntime
+}
+
 dependencies {
     implementation("me.shedaniel.cloth:cloth-config-neoforge:${cloth_config_version}")
+    compileOnly localRuntime("com.zigythebird.playeranim:PlayerAnimationLibNeo:${pal_version}") {
+        exclude(group: "io.netty")
+        exclude(group: "it.unimi.dsi")
+        exclude(group: "org.slf4j")
+    }
 }
 
 processResources {

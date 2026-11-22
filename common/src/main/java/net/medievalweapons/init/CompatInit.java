@@ -9,6 +9,7 @@ public class CompatInit {
 
     public static final boolean isBetterCombatLoaded = Services.PLATFORM.isModLoaded("bettercombat");
     public static final Boolean isLevelZLoaded = Services.PLATFORM.isModLoaded("levelz");
+    public static final boolean isPlayerAnimationLibLoaded = Services.PLATFORM.isModLoaded("player_animation_library");
 
     private static final List<String> COMPAT_PACK_MODS = List.of("additionaladditions", "betterend", "betternether", "byg", "deeperdarker", "dragonloot", "earlystage", "mythicmetals",
             "mythicupgrades", "oblivion", "paradise_lost");
