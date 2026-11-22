@@ -1,0 +1,6 @@
+{
+  "parent": "medievalweapons:item/small_axe",
+  "textures": {
+    "layer0": "medievalweapons:item/gilded_netherite_small_axe"
+  }
+}

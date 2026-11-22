@@ -3,6 +3,7 @@ package net.medievalweapons.data;
 import com.google.gson.JsonObject;
 import net.fabricmc.fabric.api.datagen.v1.FabricPackOutput;
 import net.medievalweapons.compat.CompatRecipes;
+import net.medievalweapons.init.ItemInit;
 import net.minecraft.data.CachedOutput;
 import net.minecraft.data.DataProvider;
 import net.minecraft.data.PackOutput;
@@ -32,7 +33,7 @@ public class CompatRecipeLoader implements DataProvider {
             Identifier id = entry.getKey();
             JsonObject json = entry.getValue();
 
-            boolean matches = materials.stream().anyMatch(m -> id.getPath().startsWith(m + "_"));
+            boolean matches = materials.stream().anyMatch(m -> ItemInit.ITEM_STRINGS.stream().anyMatch(item -> id.getPath().equals(m + "_" + item)));
             if (!matches){
                 continue;
             }

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "adventurez:gilded_netherite_fragment",
+  "base": "medievalweapons:netherite_ninjato",
+  "result": {
+    "id": "medievalweapons:gilded_netherite_ninjato"
+  },
+  "template": "adventurez:gilded_upgrade_smithing_template"
+}

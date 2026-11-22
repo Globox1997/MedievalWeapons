@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "adventurez:gilded_netherite_fragment",
+  "base": "medievalweapons:netherite_sickle",
+  "result": {
+    "id": "medievalweapons:gilded_netherite_sickle"
+  },
+  "template": "adventurez:gilded_upgrade_smithing_template"
+}

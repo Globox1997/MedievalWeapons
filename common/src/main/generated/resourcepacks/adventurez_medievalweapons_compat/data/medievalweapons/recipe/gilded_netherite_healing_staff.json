@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "adventurez:gilded_netherite_fragment",
+  "base": "medievalweapons:netherite_healing_staff",
+  "result": {
+    "id": "medievalweapons:gilded_netherite_healing_staff"
+  },
+  "template": "adventurez:gilded_upgrade_smithing_template"
+}

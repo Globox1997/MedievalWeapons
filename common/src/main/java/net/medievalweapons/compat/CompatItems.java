@@ -34,6 +34,7 @@ public class CompatItems {
     public static Boolean isDeeperDarkerLoaded = platform.isModLoaded("deeperdarker");
     public static Boolean isEarlyStageLoaded = platform.isModLoaded("earlystage");
     public static Boolean isOblivionLoaded = platform.isModLoaded("oblivion");
+    public static Boolean isAdventureZLoaded = platform.isModLoaded("adventurez");
 
     public static final Map<String, Set<String>> MATERIALS_BY_MOD = new LinkedHashMap<>();
 
@@ -49,6 +50,7 @@ public class CompatItems {
         MATERIALS_BY_MOD.put("deeperdarker", Set.of("warden"));
         MATERIALS_BY_MOD.put("earlystage", Set.of("steel", "damascus_steel"));
         MATERIALS_BY_MOD.put("oblivion", Set.of("solarite", "fiery_netherite", "scarlet"));
+        MATERIALS_BY_MOD.put("adventurez", Set.of("gilded_netherite"));
     }
 
     public record CompatMaterial(String name, String modId, ToolMaterial material, Identifier repairItem, boolean fireResistant, boolean franciscaFireResistant, boolean franciscaAttributes,
@@ -75,7 +77,8 @@ public class CompatItems {
             material("damascus_steel", "earlystage", BlockTags.INCORRECT_FOR_IRON_TOOL, 720, 7.0F, 2.5F, 16, "earlystage:damascus_steel_ingot", false, true, 5, 3, 3),
             material("fiery_netherite", "oblivion", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2331, 9.5F, 4.5F, 16, "oblivion:fiery_netherite_ingot", true, true, 5, 3, 3),
             material("scarlet", "oblivion", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2631, 10.0F, 5.0F, 20, "oblivion:scarlet_ingot", true, true, 5, 3, 3),
-            material("solarite", "oblivion", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2931, 11.0F, 5.5F, 25, "oblivion:solarite_ingot", true, true, 5, 3, 3)
+            material("solarite", "oblivion", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2931, 11.0F, 5.5F, 25, "oblivion:solarite_ingot", true, true, 5, 3, 3),
+            material("gilded_netherite", "adventurez", BlockTags.INCORRECT_FOR_NETHERITE_TOOL, 2331, 9.0F, 4.0F, 15, "adventurez:gilded_netherite_fragment", true, true, 5, 3, 3)
     );
 
     public static TagKey<Item> repairTag(String materialName) {

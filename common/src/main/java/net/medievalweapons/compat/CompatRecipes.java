@@ -459,6 +459,31 @@ public class CompatRecipes {
         SMITHING_RECIPES.put("rose_gold_sickle", new SmithingRecipeMaterial(MedievalMain.identifierOf("iron_sickle"), Identifier.parse("additionaladditions:rose_gold_alloy"), "item", "item",
                 MedievalMain.identifierOf("rose_gold_sickle"), Identifier.parse("additionaladditions:rose_gold_upgrade")));
 
+        SMITHING_RECIPES.put("gilded_netherite_small_axe", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_small_axe"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_small_axe"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_long_sword", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_long_sword"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_long_sword"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_dagger", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_dagger"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_dagger"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_big_axe", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_big_axe"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_big_axe"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_lance", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_lance"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_lance"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_healing_staff", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_healing_staff"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_healing_staff"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_mace", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_mace"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_mace"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_francisca", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_francisca"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_francisca"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_javelin", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_javelin"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_javelin"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_ninjato", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_ninjato"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_ninjato"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_sickle", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_sickle"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_sickle"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+        SMITHING_RECIPES.put("gilded_netherite_rapier", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_rapier"), Identifier.parse("adventurez:gilded_netherite_fragment"), "item", "item",
+                MedievalMain.identifierOf("gilded_netherite_rapier"), Identifier.parse("adventurez:gilded_upgrade_smithing_template")));
+
         // Mythic Upgrades
         SMITHING_RECIPES.put("ruby_netherite_small_axe", new SmithingRecipeMaterial(MedievalMain.identifierOf("netherite_small_axe"), Identifier.parse("mythicupgrades:ruby"), "item", "item",
                 MedievalMain.identifierOf("ruby_netherite_small_axe"), Identifier.parse("minecraft:netherite_upgrade_smithing_template")));

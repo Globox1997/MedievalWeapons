@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": "adventurez:gilded_netherite_fragment",
+  "base": "medievalweapons:netherite_long_sword",
+  "result": {
+    "id": "medievalweapons:gilded_netherite_long_sword"
+  },
+  "template": "adventurez:gilded_upgrade_smithing_template"
+}

@@ -11,7 +11,7 @@ public class CompatInit {
     public static final Boolean isLevelZLoaded = Services.PLATFORM.isModLoaded("levelz");
     public static final boolean isPlayerAnimationLibLoaded = Services.PLATFORM.isModLoaded("player_animation_library");
 
-    private static final List<String> COMPAT_PACK_MODS = List.of("additionaladditions", "betterend", "betternether", "byg", "deeperdarker", "dragonloot", "earlystage", "mythicmetals",
+    private static final List<String> COMPAT_PACK_MODS = List.of("additionaladditions", "adventurez", "betterend", "betternether", "byg", "deeperdarker", "dragonloot", "earlystage", "mythicmetals",
             "mythicupgrades", "oblivion", "paradise_lost");
 
     public static List<String> builtinPacks() {
