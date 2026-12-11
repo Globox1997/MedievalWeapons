@@ -340,6 +340,8 @@
 
   "item.medievalweapons.thalleous_sword": "Thalleous Sword",
   "entity.medievalweapons.thalleous_sword": "Thalleous Sword",
+  "item.medievalweapons.deathsinger_sword": "Deathsinger Sword",
+  "item.medievalweapons.tidesinger_staff": "Tidesinger Staff",
 
   "item.medievalweapons.item_group": "Medieval Weapons",
   "item.medievalweapons.double_handed.tooltip": "§cDouble Handed",
