@@ -128,6 +128,10 @@ public class ItemInit {
     public static final Recurve_Bow_Item RECURVE_BOW_ITEM = register("recurve_bow", new Recurve_Bow_Item(new Item.Settings().maxDamage(361)));
     // Thalleous Sword
     public static final Thalleous_Sword_Item THALLEOUS_SWORD = register("thalleous_sword", new Thalleous_Sword_Item(ToolMaterials.DIAMOND, 10, -3.0F, new Item.Settings()));
+    // Deathsinger Sword
+    public static final Thalleous_Sword_Item DEATHSINGER_SWORD = register("deathsinger_sword", new Thalleous_Sword_Item(ToolMaterials.DIAMOND, 10, -3.0F, new Item.Settings()));
+    // Tidesinger Staff
+    public static final Thalleous_Sword_Item TIDESINGER_STAFF = register("tidesinger_staff", new Thalleous_Sword_Item(ToolMaterials.DIAMOND, 10, -3.0F, new Item.Settings()));
 
     public static <I extends Item> I register(String name, I item) {
         ITEMS.put(new Identifier("medievalweapons", name), item);

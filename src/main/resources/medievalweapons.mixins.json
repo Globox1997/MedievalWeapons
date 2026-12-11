@@ -38,7 +38,8 @@
     "client.InGameHudMixin",
     "client.GameRendererMixin",
     "client.DrawContextMixin",
-    "client.PersistentProjectileEntityAccessor"
+    "client.PersistentProjectileEntityAccessor",
+    "client.BufferBuilderStorageMixin"
   ],
   "injectors": {
     "defaultRequire": 1
