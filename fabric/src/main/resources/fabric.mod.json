@@ -12,7 +12,10 @@
     "sources": "https://github.com/Globox1997/MedievalWeapons",
     "issues": "https://github.com/Globox1997/MedievalWeapons/issues"
   },
-  "license": "MIT",
+  "license": [
+    "MIT",
+    "ARR (Assets)"
+  ],
   "icon": "assets/medievalweapons/icon.png",
   "environment": "*",
   "entrypoints": {

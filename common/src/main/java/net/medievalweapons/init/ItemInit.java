@@ -31,7 +31,7 @@ public class ItemInit {
 
     public static final ResourceKey<CreativeModeTab> MEDIEVALWEAPONS_ITEM_GROUP = ResourceKey.create(Registries.CREATIVE_MODE_TAB, Identifier.fromNamespaceAndPath("medievalweapons", "item_group"));
 
-    public static final ArrayList<String> MATERIAL_STRINGS = new ArrayList<>(Arrays.asList("wooden", "stone", "iron", "golden", "diamond", "netherite"));
+    public static final ArrayList<String> MATERIAL_STRINGS = new ArrayList<>(Arrays.asList("wooden", "stone", "copper", "iron", "golden", "diamond", "netherite"));
     public static final ArrayList<String> ITEM_STRINGS = new ArrayList<>(
             Arrays.asList("small_axe", "long_sword", "dagger", "francisca", "big_axe", "javelin", "lance", "healing_staff", "mace", "ninjato", "sickle", "rapier"));
     public static final Set<Item> CUSTOM_MODEL_ITEMS = new HashSet<>();
@@ -42,6 +42,7 @@ public class ItemInit {
     static {
         MATERIALS.put("wooden", ToolMaterial.WOOD);
         MATERIALS.put("stone", ToolMaterial.STONE);
+        MATERIALS.put("copper", ToolMaterial.COPPER);
         MATERIALS.put("iron", ToolMaterial.IRON);
         MATERIALS.put("diamond", ToolMaterial.DIAMOND);
         MATERIALS.put("golden", ToolMaterial.GOLD);
@@ -49,7 +50,7 @@ public class ItemInit {
     }
 
     public record WeaponType(String suffix, WeaponFactory constructor, int damage, float speed, @Nullable WeaponProperties.Bonus bonus, @Nullable ResourceKey<SoundEvent> blockSound,
-            boolean staffBlocking) {
+                             boolean staffBlocking) {
     }
 
     @FunctionalInterface

@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "[4,)"
-license = "MIT"
+license = "GPLv3, ARR (Assets)"
 issueTrackerURL = "https://github.com/Globox1997/MedievalWeapons/issues"
 
 [[mods]]
