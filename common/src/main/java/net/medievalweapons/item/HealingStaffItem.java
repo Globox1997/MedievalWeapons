@@ -23,7 +23,7 @@ import java.util.Map;
 
 public class HealingStaffItem extends Item {
 
-    private static final Map<ToolMaterial, Integer> ADDITION = Map.of(ToolMaterial.WOOD, 1, ToolMaterial.STONE, 2, ToolMaterial.IRON, 2, ToolMaterial.GOLD, 3, ToolMaterial.DIAMOND, 4, ToolMaterial.NETHERITE, 5);
+    private static final Map<ToolMaterial, Integer> ADDITION = Map.of(ToolMaterial.WOOD, 1, ToolMaterial.STONE, 2, ToolMaterial.COPPER, 2, ToolMaterial.IRON, 2, ToolMaterial.GOLD, 3, ToolMaterial.DIAMOND, 4, ToolMaterial.NETHERITE, 5);
 
     public static final Identifier ATTACK_BONUS_MODIFIER_ID = MedievalMain.identifierOf("range_attack_bonus");
     private final int addition;

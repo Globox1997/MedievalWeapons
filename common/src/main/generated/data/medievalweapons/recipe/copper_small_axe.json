@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "d": "minecraft:copper_ingot",
+    "e": "minecraft:stick"
+  },
+  "pattern": [
+    " dd",
+    " ed",
+    "e  "
+  ],
+  "result": {
+    "count": 1,
+    "id": "medievalweapons:copper_small_axe"
+  }
+}

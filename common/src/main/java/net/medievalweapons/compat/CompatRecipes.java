@@ -81,6 +81,29 @@ public class CompatRecipes {
                 new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.GOLD_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("golden_sickle"), "sickle"));
         VANILLA_SHAPED_RECIPES.put("golden_rapier",
                 new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.GOLD_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("golden_rapier"), "rapier"));
+        VANILLA_SHAPED_RECIPES.put("copper_big_axe",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_big_axe"), "big_axe"));
+        VANILLA_SHAPED_RECIPES.put("copper_dagger",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_dagger"), "dagger"));
+        VANILLA_SHAPED_RECIPES.put("copper_francisca",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_francisca"), "francisca"));
+        VANILLA_SHAPED_RECIPES.put("copper_healing_staff",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_healing_staff"), "healing_staff"));
+        VANILLA_SHAPED_RECIPES.put("copper_javelin",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_javelin"), "javelin"));
+        VANILLA_SHAPED_RECIPES.put("copper_lance",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_lance"), "lance"));
+        VANILLA_SHAPED_RECIPES.put("copper_long_sword",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_long_sword"), "long_sword"));
+        VANILLA_SHAPED_RECIPES.put("copper_mace", new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_mace"), "mace"));
+        VANILLA_SHAPED_RECIPES.put("copper_small_axe",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_small_axe"), "small_axe"));
+        VANILLA_SHAPED_RECIPES.put("copper_ninjato",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_ninjato"), "ninjato"));
+        VANILLA_SHAPED_RECIPES.put("copper_sickle",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_sickle"), "sickle"));
+        VANILLA_SHAPED_RECIPES.put("copper_rapier",
+                new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.COPPER_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("copper_rapier"), "rapier"));
         // Iron
         VANILLA_SHAPED_RECIPES.put("iron_big_axe",
                 new ShapedRecipeMaterial(BuiltInRegistries.ITEM.getKey(Items.IRON_INGOT), BuiltInRegistries.ITEM.getKey(Items.STICK), "item", "item", MedievalMain.identifierOf("iron_big_axe"), "big_axe"));

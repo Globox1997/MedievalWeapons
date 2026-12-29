@@ -13,7 +13,7 @@ import java.util.Map;
 
 public class MaceItem extends Item {
 
-    private static final Map<ToolMaterial, Integer> ADDITION = Map.of(ToolMaterial.WOOD, 0, ToolMaterial.STONE, 0, ToolMaterial.IRON, 1, ToolMaterial.GOLD, 2, ToolMaterial.DIAMOND, 2, ToolMaterial.NETHERITE, 3);
+    private static final Map<ToolMaterial, Integer> ADDITION = Map.of(ToolMaterial.WOOD, 0, ToolMaterial.STONE, 0, ToolMaterial.COPPER, 0, ToolMaterial.IRON, 1, ToolMaterial.GOLD, 2, ToolMaterial.DIAMOND, 2, ToolMaterial.NETHERITE, 3);
 
     private final int addition;
 

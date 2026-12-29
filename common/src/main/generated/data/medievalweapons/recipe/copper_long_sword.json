@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "d": "minecraft:copper_ingot",
+    "e": "minecraft:stick"
+  },
+  "pattern": [
+    "  d",
+    "dd ",
+    "ed "
+  ],
+  "result": {
+    "count": 1,
+    "id": "medievalweapons:copper_long_sword"
+  }
+}
