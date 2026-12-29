@@ -1,11 +1,14 @@
 plugins {
-	id 'fabric-loom' version '1.3-SNAPSHOT'
+	id 'fabric-loom' version '1.20-SNAPSHOT'
 	id 'maven-publish'
 }
 
-archivesBaseName = project.archives_base_name
 version = project.mod_version
 group = project.maven_group
+
+loom {
+	accessWidenerPath = file("src/main/resources/medievalweapons.aw")
+}
 
 repositories {
 	maven { url "https://maven.shedaniel.me/" }
@@ -24,7 +27,7 @@ dependencies {
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 
 	// Reach Entity Attributes 
-	modCompileOnly ("com.jamieswhiteshirt:reach-entity-attributes:${project.reach_attributes_version}"), {
+	modCompileOnly ("com.jamieswhiteshirt:reach-entity-attributes:${project.reach_attributes_version}") {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	// Config
@@ -44,50 +47,47 @@ dependencies {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
     // DragonLoot
-	modCompileOnly ('maven.modrinth:dragonloot:1.1.2') {
+	modCompileOnly ('maven.modrinth:dragonloot:1.1.4+1.20.1') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	//Better End/Nether
-	modCompileOnly ('maven.modrinth:bclib:3.0.13') {
+	modCompileOnly ('maven.modrinth:bclib:t2JmkvrM') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
-	modCompileOnly ('maven.modrinth:betterend:4.0.10') {
+	modCompileOnly ('maven.modrinth:betterend:iXOeZwfF') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
-	modCompileOnly ('maven.modrinth:betternether:9.0.9') {
+	modCompileOnly ('maven.modrinth:betternether:Bsjj579o') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	// Mythic Metals
-	modCompileOnly ('maven.modrinth:mythicmetals:0.18.2+1.20') {
+	modCompileOnly ('maven.modrinth:mythicmetals:0.19.12+1.20.1') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	// Paradise Lost
-	modCompileOnly ('maven.modrinth:paradise-lost:2.1.0') {
+	modCompileOnly ('maven.modrinth:paradise-lost:2.2.6-beta+1.20.0') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	// BYG
-	modCompileOnly ('maven.modrinth:biomesyougo:1.19.2-2.0.1.2-fabric') {
+	modCompileOnly ('maven.modrinth:biomesyougo:b3yqYAnG') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	// Additional Additions
-	modCompileOnly ('maven.modrinth:addadd:5.3.0') {
+	modCompileOnly ('maven.modrinth:addadd:1ljqbdZZ') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	// Mythic Upgrades
-	modCompileOnly ('maven.modrinth:mythic-upgrades:2.3.2+mc1.20.1') {
+	modCompileOnly ('maven.modrinth:mythic-upgrades:aEqbbi2R') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	// LevelZ
-	modCompileOnly ('maven.modrinth:levelz:1.4.9+1.20') {
+	modCompileOnly ('maven.modrinth:levelz:1.4.13+1.20.1') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
 	// Deeper and Darker
-	modCompileOnly ('maven.modrinth:deeperdarker:fabric-1.20-1.2.0') {
+	modCompileOnly ('maven.modrinth:deeperdarker:2.0.0s-beta.4+1.20.1') {
 		exclude(group: "net.fabricmc.fabric-api")
 	}
-	// modCompileOnly modRuntime('curse.maven:alloy-forgery-438718:3420068') {
-	//  	exclude(group: "net.fabricmc.fabric-api")
-	// }
 }
 
 processResources {

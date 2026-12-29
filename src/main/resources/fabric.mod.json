@@ -36,9 +36,7 @@
     "fabricloader": ">=${loader_version}",
     "cloth-config2": ">=${cloth_config_version}"
   },
-  "suggests": {
-    "another-mod": "*"
-  },
+  "accessWidener": "medievalweapons.aw",
   "custom": {
     "mc-publish": {
       "modrinth": "C37HUu02",

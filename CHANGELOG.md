@@ -1,8 +1,6 @@
 ### Added:
 - 
 ### Fixed:
-- Fixed mythic upgrades compat
-- Fixed better nether compat
-- Fixed advancement log error
+- 
 ### Changed:
-- Tweaked francisca renderer
+- Backported deathsinger sword, tidesinger staff and colored glint by CaptainGamer10
