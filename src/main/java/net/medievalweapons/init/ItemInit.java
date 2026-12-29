@@ -15,7 +15,6 @@ import net.medievalweapons.item.*;
 import net.minecraft.component.type.AttributeModifierSlot;
 import net.minecraft.component.type.AttributeModifiersComponent;
 import net.minecraft.enchantment.Enchantments;
-import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.entity.EntityType;
 import net.minecraft.entity.SpawnGroup;
 import net.minecraft.entity.attribute.EntityAttribute;
@@ -27,6 +26,7 @@ import net.minecraft.registry.Registry;
 import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.entry.RegistryEntry;
+import net.minecraft.server.network.ServerPlayerEntity;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
 import org.jetbrains.annotations.Nullable;
@@ -48,17 +48,8 @@ public class ItemInit {
     public static final Map<Identifier, Item> ITEMS = new LinkedHashMap<>();
     private static final List<Item> GROUP_ITEMS = new ArrayList<>();
 
-    public record WeaponType(
-            String suffix,
-            WeaponFactory constructor,
-            int damage,
-            float speed,
-            boolean hasEntity,
-            @Nullable RegistryEntry<EntityAttribute> attribute,
-            @Nullable EntityAttributeModifier modifier,
-            @Nullable AttributeModifierSlot slot,
-            String[] pattern
-    ) {
+    public record WeaponType(String suffix, WeaponFactory constructor, int damage, float speed, boolean hasEntity, @Nullable RegistryEntry<EntityAttribute> attribute,
+                             @Nullable EntityAttributeModifier modifier, @Nullable AttributeModifierSlot slot, String[] pattern) {
     }
 
     @FunctionalInterface
@@ -66,7 +57,6 @@ public class ItemInit {
         Item create(ToolMaterial material, Item.Settings settings, String fullId);
     }
 
-    // TODO: USE PATTERN TO GENERATE RECIPES
     public static final List<WeaponType> TYPES = List.of(
             new WeaponType("small_axe", (material, settings, id) -> new SmallAxeItem(material, settings), ConfigInit.CONFIG.battle_axe_attack_damage, ConfigInit.CONFIG.battle_axe_attack_speed, false, null, null, null, new String[]{"iii", "ipi", " s "}),
             new WeaponType("long_sword", (material, settings, id) -> new LongSwordItem(material, settings), ConfigInit.CONFIG.long_sword_attack_damage, ConfigInit.CONFIG.long_sword_attack_speed, false, EntityAttributes.PLAYER_ENTITY_INTERACTION_RANGE, new EntityAttributeModifier(LongSwordItem.ATTACK_BONUS_MODIFIER_ID, ConfigInit.CONFIG.long_sword_range, EntityAttributeModifier.Operation.ADD_VALUE), AttributeModifierSlot.MAINHAND, new String[]{"i", "s"}),
@@ -172,11 +162,11 @@ public class ItemInit {
     }
 
     public static String getFormattedName(ToolMaterials mat, String suffix) {
-        String matName = mat.name().toLowerCase();
-        if (matName.equals("gold")){
+        String matName = mat.name().toLowerCase(Locale.ROOT);
+        if (matName.equals("gold")) {
             matName = "golden";
         }
-        if (matName.equals("wood")){
+        if (matName.equals("wood")) {
             matName = "wooden";
         }
         return matName + "_" + suffix;
